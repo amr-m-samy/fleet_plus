@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+  <data noupdate="1">
+    <record id="brand_alfa_romeo" model="fleet.vehicle.model.brand">
+      <field name="name">Alfa Romeo</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/alfa-romeo.png"
+      />
+    </record>
+
+    <record id="brand_aston_martin" model="fleet.vehicle.model.brand">
+      <field name="name">Aston Martin</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/aston-martin.png"
+      />
+    </record>
+
+    <record id="brand_audi" model="fleet.vehicle.model.brand">
+      <field name="name">Audi</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/audi.png"
+      />
+    </record>
+
+    <record id="brand_baic" model="fleet.vehicle.model.brand">
+      <field name="name">BAIC</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/baic-motor.png"
+      />
+    </record>
+
+    <record id="brand_bmw" model="fleet.vehicle.model.brand">
+      <field name="name">BMW</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/bmw.png"
+      />
+    </record>
+
+    <record id="brand_brilliance" model="fleet.vehicle.model.brand">
+      <field name="name">Brilliance</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/brilliance.png"
+      />
+    </record>
+
+    <record id="brand_byd" model="fleet.vehicle.model.brand">
+      <field name="name">BYD</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/byd.png"
+      />
+    </record>
+
+    <record id="brand_changan" model="fleet.vehicle.model.brand">
+      <field name="name">Changan</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/changan.png"
+      />
+    </record>
+
+    <record id="brand_chery" model="fleet.vehicle.model.brand">
+      <field name="name">Chery</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/chery.png"
+      />
+    </record>
+
+    <record id="brand_chevrolet" model="fleet.vehicle.model.brand">
+      <field name="name">Chevrolet</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/chevrolet.png"
+      />
+    </record>
+
+    <record id="brand_chrysler" model="fleet.vehicle.model.brand">
+      <field name="name">Chrysler</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/chrysler.png"
+      />
+    </record>
+
+    <record id="brand_citroen" model="fleet.vehicle.model.brand">
+      <field name="name">Citroen</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/citroen.png"
+      />
+    </record>
+
+    <record id="brand_cupra" model="fleet.vehicle.model.brand">
+      <field name="name">Cupra</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/cupra.png"
+      />
+    </record>
+
+    <record id="brand_daewoo" model="fleet.vehicle.model.brand">
+      <field name="name">Daewoo</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/daewoo.png"
+      />
+    </record>
+
+    <record id="brand_daihatsu" model="fleet.vehicle.model.brand">
+      <field name="name">Daihatsu</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/daihatsu.png"
+      />
+    </record>
+
+    <record id="brand_dfsk" model="fleet.vehicle.model.brand">
+      <field name="name">DFSK</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/dongfeng.png"
+      />
+    </record>
+
+    <record id="brand_dodge" model="fleet.vehicle.model.brand">
+      <field name="name">Dodge</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/dodge.png"
+      />
+    </record>
+
+    <record id="brand_fiat" model="fleet.vehicle.model.brand">
+      <field name="name">Fiat</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/fiat.png"
+      />
+    </record>
+
+    <record id="brand_ford" model="fleet.vehicle.model.brand">
+      <field name="name">Ford</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/ford.png"
+      />
+    </record>
+
+    <record id="brand_geely" model="fleet.vehicle.model.brand">
+      <field name="name">Geely</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/geely.png"
+      />
+    </record>
+
+    <record id="brand_haval" model="fleet.vehicle.model.brand">
+      <field name="name">Haval</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/haval.png"
+      />
+    </record>
+
+    <record id="brand_honda" model="fleet.vehicle.model.brand">
+      <field name="name">Honda</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/honda.png"
+      />
+    </record>
+
+    <record id="brand_hyundai" model="fleet.vehicle.model.brand">
+      <field name="name">Hyundai</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/hyundai.png"
+      />
+    </record>
+
+    <record id="brand_jac" model="fleet.vehicle.model.brand">
+      <field name="name">JAC</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/jac.png"
+      />
+    </record>
+
+    <record id="brand_jaguar" model="fleet.vehicle.model.brand">
+      <field name="name">Jaguar</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/jaguar.png"
+      />
+    </record>
+
+    <record id="brand_jeep" model="fleet.vehicle.model.brand">
+      <field name="name">Jeep</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/jeep.png"
+      />
+    </record>
+
+    <record id="brand_jetour" model="fleet.vehicle.model.brand">
+      <field name="name">Jetour</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/jetour.png"
+      />
+    </record>
+
+    <record id="brand_kia" model="fleet.vehicle.model.brand">
+      <field name="name">Kia</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/kia.png"
+      />
+    </record>
+
+    <record id="brand_lada" model="fleet.vehicle.model.brand">
+      <field name="name">Lada</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/lada.png"
+      />
+    </record>
+
+    <record id="brand_land_rover" model="fleet.vehicle.model.brand">
+      <field name="name">Land Rover</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/land-rover.png"
+      />
+    </record>
+
+    <record id="brand_lexus" model="fleet.vehicle.model.brand">
+      <field name="name">Lexus</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/lexus.png"
+      />
+    </record>
+
+    <record id="brand_mazda" model="fleet.vehicle.model.brand">
+      <field name="name">Mazda</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/mazda.png"
+      />
+    </record>
+
+    <record id="brand_mercedes_benz" model="fleet.vehicle.model.brand">
+      <field name="name">Mercedes-Benz</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/mercedes-benz.png"
+      />
+    </record>
+
+    <record id="brand_mg" model="fleet.vehicle.model.brand">
+      <field name="name">MG</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/mg.png"
+      />
+    </record>
+
+    <record id="brand_mini" model="fleet.vehicle.model.brand">
+      <field name="name">Mini</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/mini.png"
+      />
+    </record>
+
+    <record id="brand_mitsubishi" model="fleet.vehicle.model.brand">
+      <field name="name">Mitsubishi</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/mitsubishi.png"
+      />
+    </record>
+
+    <record id="brand_nissan" model="fleet.vehicle.model.brand">
+      <field name="name">Nissan</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/nissan.png"
+      />
+    </record>
+
+    <record id="brand_opel" model="fleet.vehicle.model.brand">
+      <field name="name">Opel</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/opel.png"
+      />
+    </record>
+
+    <record id="brand_peugeot" model="fleet.vehicle.model.brand">
+      <field name="name">Peugeot</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/peugeot.png"
+      />
+    </record>
+
+    <record id="brand_porsche" model="fleet.vehicle.model.brand">
+      <field name="name">Porsche</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/porsche.png"
+      />
+    </record>
+
+    <record id="brand_proton" model="fleet.vehicle.model.brand">
+      <field name="name">Proton</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/proton.png"
+      />
+    </record>
+
+    <record id="brand_renault" model="fleet.vehicle.model.brand">
+      <field name="name">Renault</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/renault.png"
+      />
+    </record>
+
+    <record id="brand_seat" model="fleet.vehicle.model.brand">
+      <field name="name">Seat</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/seat.png"
+      />
+    </record>
+
+    <record id="brand_skoda" model="fleet.vehicle.model.brand">
+      <field name="name">Skoda</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/skoda.png"
+      />
+    </record>
+
+    <record id="brand_soueast" model="fleet.vehicle.model.brand">
+      <field name="name">Soueast</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/soueast.png"
+      />
+    </record>
+
+    <record id="brand_speranza" model="fleet.vehicle.model.brand">
+      <field name="name">Speranza</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/speranza.png"
+      />
+    </record>
+
+    <record id="brand_ssangyong" model="fleet.vehicle.model.brand">
+      <field name="name">SsangYong</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/ssangyong.png"
+      />
+    </record>
+
+    <record id="brand_subaru" model="fleet.vehicle.model.brand">
+      <field name="name">Subaru</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/subaru.png"
+      />
+    </record>
+
+    <record id="brand_suzuki" model="fleet.vehicle.model.brand">
+      <field name="name">Suzuki</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/suzuki.png"
+      />
+    </record>
+
+    <record id="brand_toyota" model="fleet.vehicle.model.brand">
+      <field name="name">Toyota</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/toyota.png"
+      />
+    </record>
+
+    <record id="brand_volkswagen" model="fleet.vehicle.model.brand">
+      <field name="name">Volkswagen</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/volkswagen.png"
+      />
+    </record>
+
+    <record id="brand_volvo" model="fleet.vehicle.model.brand">
+      <field name="name">Volvo</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/volvo.png"
+      />
+    </record>
+
+    <record id="brand_zotye" model="fleet.vehicle.model.brand">
+      <field name="name">Zotye</field>
+      <field
+        name="image_128"
+        type="base64"
+        file="match_driver/static/src/img/car_brands/zotye.png"
+      />
+    </record>
+  </data>
+</odoo>

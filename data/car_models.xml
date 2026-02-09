@@ -1,0 +1,3275 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+  <data noupdate="1">
+    <record id="model_alfa_romeo_146" model="fleet.vehicle.model">
+      <field name="name">146</field>
+      <field name="brand_id" eval="ref('brand_alfa_romeo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_alfa_romeo_147" model="fleet.vehicle.model">
+      <field name="name">147</field>
+      <field name="brand_id" eval="ref('brand_alfa_romeo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_alfa_romeo_156" model="fleet.vehicle.model">
+      <field name="name">156</field>
+      <field name="brand_id" eval="ref('brand_alfa_romeo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_alfa_romeo_159" model="fleet.vehicle.model">
+      <field name="name">159</field>
+      <field name="brand_id" eval="ref('brand_alfa_romeo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_alfa_romeo_giulietta" model="fleet.vehicle.model">
+      <field name="name">Giulietta</field>
+      <field name="brand_id" eval="ref('brand_alfa_romeo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_alfa_romeo_mito" model="fleet.vehicle.model">
+      <field name="name">MiTo</field>
+      <field name="brand_id" eval="ref('brand_alfa_romeo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_alfa_romeo_stelvio" model="fleet.vehicle.model">
+      <field name="name">Stelvio</field>
+      <field name="brand_id" eval="ref('brand_alfa_romeo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_alfa_romeo_giulia" model="fleet.vehicle.model">
+      <field name="name">Giulia</field>
+      <field name="brand_id" eval="ref('brand_alfa_romeo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_aston_martin_db9" model="fleet.vehicle.model">
+      <field name="name">DB9</field>
+      <field name="brand_id" eval="ref('brand_aston_martin')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_aston_martin_vantage" model="fleet.vehicle.model">
+      <field name="name">Vantage</field>
+      <field name="brand_id" eval="ref('brand_aston_martin')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_audi_a1" model="fleet.vehicle.model">
+      <field name="name">A1</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_audi_a3" model="fleet.vehicle.model">
+      <field name="name">A3</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_audi_a4" model="fleet.vehicle.model">
+      <field name="name">A4</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_audi_a5" model="fleet.vehicle.model">
+      <field name="name">A5</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_audi_a6" model="fleet.vehicle.model">
+      <field name="name">A6</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_audi_a7" model="fleet.vehicle.model">
+      <field name="name">A7</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_audi_a8" model="fleet.vehicle.model">
+      <field name="name">A8</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_audi_q2" model="fleet.vehicle.model">
+      <field name="name">Q2</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_audi_q3" model="fleet.vehicle.model">
+      <field name="name">Q3</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_audi_q5" model="fleet.vehicle.model">
+      <field name="name">Q5</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_audi_q7" model="fleet.vehicle.model">
+      <field name="name">Q7</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_audi_q8" model="fleet.vehicle.model">
+      <field name="name">Q8</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_audi_tt" model="fleet.vehicle.model">
+      <field name="name">TT</field>
+      <field name="brand_id" eval="ref('brand_audi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_baic_x3" model="fleet.vehicle.model">
+      <field name="name">X3</field>
+      <field name="brand_id" eval="ref('brand_baic')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_baic_x5" model="fleet.vehicle.model">
+      <field name="name">X5</field>
+      <field name="brand_id" eval="ref('brand_baic')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_baic_x7" model="fleet.vehicle.model">
+      <field name="name">X7</field>
+      <field name="brand_id" eval="ref('brand_baic')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_baic_bj40" model="fleet.vehicle.model">
+      <field name="name">BJ40</field>
+      <field name="brand_id" eval="ref('brand_baic')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_bmw_1_series" model="fleet.vehicle.model">
+      <field name="name">1 Series</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_bmw_2_series" model="fleet.vehicle.model">
+      <field name="name">2 Series</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_bmw_3_series" model="fleet.vehicle.model">
+      <field name="name">3 Series</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_bmw_4_series" model="fleet.vehicle.model">
+      <field name="name">4 Series</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_bmw_5_series" model="fleet.vehicle.model">
+      <field name="name">5 Series</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_bmw_7_series" model="fleet.vehicle.model">
+      <field name="name">7 Series</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_bmw_x1" model="fleet.vehicle.model">
+      <field name="name">X1</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_bmw_x2" model="fleet.vehicle.model">
+      <field name="name">X2</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_bmw_x3" model="fleet.vehicle.model">
+      <field name="name">X3</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_bmw_x4" model="fleet.vehicle.model">
+      <field name="name">X4</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_bmw_x5" model="fleet.vehicle.model">
+      <field name="name">X5</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_bmw_x6" model="fleet.vehicle.model">
+      <field name="name">X6</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_bmw_x7" model="fleet.vehicle.model">
+      <field name="name">X7</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_bmw_i3" model="fleet.vehicle.model">
+      <field name="name">i3</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_bmw_i8" model="fleet.vehicle.model">
+      <field name="name">i8</field>
+      <field name="brand_id" eval="ref('brand_bmw')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_brilliance_cross" model="fleet.vehicle.model">
+      <field name="name">Cross</field>
+      <field name="brand_id" eval="ref('brand_brilliance')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_brilliance_frv" model="fleet.vehicle.model">
+      <field name="name">FRV</field>
+      <field name="brand_id" eval="ref('brand_brilliance')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_brilliance_fsv" model="fleet.vehicle.model">
+      <field name="name">FSV</field>
+      <field name="brand_id" eval="ref('brand_brilliance')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_brilliance_galena" model="fleet.vehicle.model">
+      <field name="name">Galena</field>
+      <field name="brand_id" eval="ref('brand_brilliance')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_brilliance_splendor" model="fleet.vehicle.model">
+      <field name="name">Splendor</field>
+      <field name="brand_id" eval="ref('brand_brilliance')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_brilliance_v3" model="fleet.vehicle.model">
+      <field name="name">V3</field>
+      <field name="brand_id" eval="ref('brand_brilliance')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_brilliance_v5" model="fleet.vehicle.model">
+      <field name="name">V5</field>
+      <field name="brand_id" eval="ref('brand_brilliance')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_brilliance_v6" model="fleet.vehicle.model">
+      <field name="name">V6</field>
+      <field name="brand_id" eval="ref('brand_brilliance')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_byd_f0" model="fleet.vehicle.model">
+      <field name="name">F0</field>
+      <field name="brand_id" eval="ref('brand_byd')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_byd_f3" model="fleet.vehicle.model">
+      <field name="name">F3</field>
+      <field name="brand_id" eval="ref('brand_byd')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_byd_l3" model="fleet.vehicle.model">
+      <field name="name">L3</field>
+      <field name="brand_id" eval="ref('brand_byd')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_byd_s5" model="fleet.vehicle.model">
+      <field name="name">S5</field>
+      <field name="brand_id" eval="ref('brand_byd')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_byd_song" model="fleet.vehicle.model">
+      <field name="name">Song</field>
+      <field name="brand_id" eval="ref('brand_byd')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_changan_alsvin" model="fleet.vehicle.model">
+      <field name="name">Alsvin</field>
+      <field name="brand_id" eval="ref('brand_changan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_changan_cs15" model="fleet.vehicle.model">
+      <field name="name">CS15</field>
+      <field name="brand_id" eval="ref('brand_changan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_changan_cs35" model="fleet.vehicle.model">
+      <field name="name">CS35</field>
+      <field name="brand_id" eval="ref('brand_changan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_changan_cs55" model="fleet.vehicle.model">
+      <field name="name">CS55</field>
+      <field name="brand_id" eval="ref('brand_changan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_changan_eado" model="fleet.vehicle.model">
+      <field name="name">Eado</field>
+      <field name="brand_id" eval="ref('brand_changan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chery_a11" model="fleet.vehicle.model">
+      <field name="name">A11</field>
+      <field name="brand_id" eval="ref('brand_chery')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chery_a15" model="fleet.vehicle.model">
+      <field name="name">A15</field>
+      <field name="brand_id" eval="ref('brand_chery')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chery_arrizo_5" model="fleet.vehicle.model">
+      <field name="name">Arrizo 5</field>
+      <field name="brand_id" eval="ref('brand_chery')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chery_envy" model="fleet.vehicle.model">
+      <field name="name">Envy</field>
+      <field name="brand_id" eval="ref('brand_chery')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chery_tiggo" model="fleet.vehicle.model">
+      <field name="name">Tiggo</field>
+      <field name="brand_id" eval="ref('brand_chery')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_chery_tiggo_3" model="fleet.vehicle.model">
+      <field name="name">Tiggo 3</field>
+      <field name="brand_id" eval="ref('brand_chery')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_chery_tiggo_4" model="fleet.vehicle.model">
+      <field name="name">Tiggo 4</field>
+      <field name="brand_id" eval="ref('brand_chery')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_chery_tiggo_7" model="fleet.vehicle.model">
+      <field name="name">Tiggo 7</field>
+      <field name="brand_id" eval="ref('brand_chery')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_chery_tiggo_8" model="fleet.vehicle.model">
+      <field name="name">Tiggo 8</field>
+      <field name="brand_id" eval="ref('brand_chery')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_chevrolet_aveo" model="fleet.vehicle.model">
+      <field name="name">Aveo</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chevrolet_bear" model="fleet.vehicle.model">
+      <field name="name">Bear</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_chevrolet_captiva" model="fleet.vehicle.model">
+      <field name="name">Captiva</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_chevrolet_cruze" model="fleet.vehicle.model">
+      <field name="name">Cruze</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chevrolet_equinox" model="fleet.vehicle.model">
+      <field name="name">Equinox</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_chevrolet_lanos" model="fleet.vehicle.model">
+      <field name="name">Lanos</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chevrolet_malibu" model="fleet.vehicle.model">
+      <field name="name">Malibu</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chevrolet_n300" model="fleet.vehicle.model">
+      <field name="name">N300</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_van')" />
+    </record>
+    <record id="model_chevrolet_optra" model="fleet.vehicle.model">
+      <field name="name">Optra</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chevrolet_sonic" model="fleet.vehicle.model">
+      <field name="name">Sonic</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_chevrolet_spark" model="fleet.vehicle.model">
+      <field name="name">Spark</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_chevrolet_trax" model="fleet.vehicle.model">
+      <field name="name">Trax</field>
+      <field name="brand_id" eval="ref('brand_chevrolet')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_chrysler_300c" model="fleet.vehicle.model">
+      <field name="name">300C</field>
+      <field name="brand_id" eval="ref('brand_chrysler')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chrysler_pacifica" model="fleet.vehicle.model">
+      <field name="name">Pacifica</field>
+      <field name="brand_id" eval="ref('brand_chrysler')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_chrysler_pt_cruiser" model="fleet.vehicle.model">
+      <field name="name">PT Cruiser</field>
+      <field name="brand_id" eval="ref('brand_chrysler')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_chrysler_sebring" model="fleet.vehicle.model">
+      <field name="name">Sebring</field>
+      <field name="brand_id" eval="ref('brand_chrysler')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_chrysler_town_country" model="fleet.vehicle.model">
+      <field name="name">Town and Country</field>
+      <field name="brand_id" eval="ref('brand_chrysler')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_citroen_ax" model="fleet.vehicle.model">
+      <field name="name">AX</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_citroen_c3" model="fleet.vehicle.model">
+      <field name="name">C3</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_citroen_c3_aircross" model="fleet.vehicle.model">
+      <field name="name">C3 Aircross</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_citroen_c4" model="fleet.vehicle.model">
+      <field name="name">C4</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_citroen_c4_picasso" model="fleet.vehicle.model">
+      <field name="name">C4 Picasso</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_citroen_c5" model="fleet.vehicle.model">
+      <field name="name">C5</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_citroen_c5_aircross" model="fleet.vehicle.model">
+      <field name="name">C5 Aircross</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_citroen_c_elysee" model="fleet.vehicle.model">
+      <field name="name">C-Elysee</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_citroen_ds3" model="fleet.vehicle.model">
+      <field name="name">DS3</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_citroen_ds4" model="fleet.vehicle.model">
+      <field name="name">DS4</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_citroen_ds5" model="fleet.vehicle.model">
+      <field name="name">DS5</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_citroen_ds7" model="fleet.vehicle.model">
+      <field name="name">DS7</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_citroen_grand_c4_picasso" model="fleet.vehicle.model">
+      <field name="name">Grand C4 Picasso</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_citroen_xsara" model="fleet.vehicle.model">
+      <field name="name">Xsara</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_citroen_zx" model="fleet.vehicle.model">
+      <field name="name">ZX</field>
+      <field name="brand_id" eval="ref('brand_citroen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_cupra_formentor" model="fleet.vehicle.model">
+      <field name="name">Formentor</field>
+      <field name="brand_id" eval="ref('brand_cupra')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_cupra_leon" model="fleet.vehicle.model">
+      <field name="name">Leon</field>
+      <field name="brand_id" eval="ref('brand_cupra')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_daewoo_cielo" model="fleet.vehicle.model">
+      <field name="name">Cielo</field>
+      <field name="brand_id" eval="ref('brand_daewoo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_daewoo_espero" model="fleet.vehicle.model">
+      <field name="name">Espero</field>
+      <field name="brand_id" eval="ref('brand_daewoo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_daewoo_juliet" model="fleet.vehicle.model">
+      <field name="name">Juliet</field>
+      <field name="brand_id" eval="ref('brand_daewoo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_daewoo_lanos" model="fleet.vehicle.model">
+      <field name="name">Lanos</field>
+      <field name="brand_id" eval="ref('brand_daewoo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_daewoo_leganza" model="fleet.vehicle.model">
+      <field name="name">Leganza</field>
+      <field name="brand_id" eval="ref('brand_daewoo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_daewoo_matiz" model="fleet.vehicle.model">
+      <field name="name">Matiz</field>
+      <field name="brand_id" eval="ref('brand_daewoo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_daewoo_nubira" model="fleet.vehicle.model">
+      <field name="name">Nubira</field>
+      <field name="brand_id" eval="ref('brand_daewoo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_daihatsu_charade" model="fleet.vehicle.model">
+      <field name="name">Charade</field>
+      <field name="brand_id" eval="ref('brand_daihatsu')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_daihatsu_grand_terios" model="fleet.vehicle.model">
+      <field name="name">Grand Terios</field>
+      <field name="brand_id" eval="ref('brand_daihatsu')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_daihatsu_mira" model="fleet.vehicle.model">
+      <field name="name">Mira</field>
+      <field name="brand_id" eval="ref('brand_daihatsu')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_daihatsu_sirion" model="fleet.vehicle.model">
+      <field name="name">Sirion</field>
+      <field name="brand_id" eval="ref('brand_daihatsu')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_daihatsu_terios" model="fleet.vehicle.model">
+      <field name="name">Terios</field>
+      <field name="brand_id" eval="ref('brand_daihatsu')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_dfsk_eagle_580" model="fleet.vehicle.model">
+      <field name="name">Eagle 580</field>
+      <field name="brand_id" eval="ref('brand_dfsk')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_dfsk_glory_330" model="fleet.vehicle.model">
+      <field name="name">Glory 330</field>
+      <field name="brand_id" eval="ref('brand_dfsk')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_dodge_charger" model="fleet.vehicle.model">
+      <field name="name">Charger</field>
+      <field name="brand_id" eval="ref('brand_dodge')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_dodge_dart" model="fleet.vehicle.model">
+      <field name="name">Dart</field>
+      <field name="brand_id" eval="ref('brand_dodge')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_dodge_durango" model="fleet.vehicle.model">
+      <field name="name">Durango</field>
+      <field name="brand_id" eval="ref('brand_dodge')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_dodge_ram" model="fleet.vehicle.model">
+      <field name="name">Ram</field>
+      <field name="brand_id" eval="ref('brand_dodge')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_truck')" />
+    </record>
+    <record id="model_fiat_127" model="fleet.vehicle.model">
+      <field name="name">127</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_fiat_128" model="fleet.vehicle.model">
+      <field name="name">128</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_fiat_131" model="fleet.vehicle.model">
+      <field name="name">131</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_fiat_132" model="fleet.vehicle.model">
+      <field name="name">132</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_fiat_500" model="fleet.vehicle.model">
+      <field name="name">500</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_fiat_500c" model="fleet.vehicle.model">
+      <field name="name">500C</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_convertible')"
+      />
+    </record>
+    <record id="model_fiat_500x" model="fleet.vehicle.model">
+      <field name="name">500X</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_fiat_brava" model="fleet.vehicle.model">
+      <field name="name">Brava</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_fiat_bravo" model="fleet.vehicle.model">
+      <field name="name">Bravo</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_fiat_doblo" model="fleet.vehicle.model">
+      <field name="name">Doblo</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_van')" />
+    </record>
+    <record id="model_fiat_fiorino" model="fleet.vehicle.model">
+      <field name="name">Fiorino</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_van')" />
+    </record>
+    <record id="model_fiat_grande_punto" model="fleet.vehicle.model">
+      <field name="name">Grande Punto</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_fiat_linea" model="fleet.vehicle.model">
+      <field name="name">Linea</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_fiat_palio" model="fleet.vehicle.model">
+      <field name="name">Palio</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_fiat_panda" model="fleet.vehicle.model">
+      <field name="name">Panda</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_fiat_petra" model="fleet.vehicle.model">
+      <field name="name">Petra</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_fiat_polonez" model="fleet.vehicle.model">
+      <field name="name">Polonez</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_fiat_punto" model="fleet.vehicle.model">
+      <field name="name">Punto</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_fiat_qubo" model="fleet.vehicle.model">
+      <field name="name">Qubo</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_fiat_regata" model="fleet.vehicle.model">
+      <field name="name">Regata</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_fiat_ritmo" model="fleet.vehicle.model">
+      <field name="name">Ritmo</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_fiat_siena" model="fleet.vehicle.model">
+      <field name="name">Siena</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_fiat_tempra" model="fleet.vehicle.model">
+      <field name="name">Tempra</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_fiat_tipo" model="fleet.vehicle.model">
+      <field name="name">Tipo</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_fiat_uno" model="fleet.vehicle.model">
+      <field name="name">Uno</field>
+      <field name="brand_id" eval="ref('brand_fiat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_ford_b_max" model="fleet.vehicle.model">
+      <field name="name">B-Max</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_ford_ecosport" model="fleet.vehicle.model">
+      <field name="name">EcoSport</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_ford_escape" model="fleet.vehicle.model">
+      <field name="name">Escape</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_ford_escort" model="fleet.vehicle.model">
+      <field name="name">Escort</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_ford_explorer" model="fleet.vehicle.model">
+      <field name="name">Explorer</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_ford_fiesta" model="fleet.vehicle.model">
+      <field name="name">Fiesta</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_ford_focus" model="fleet.vehicle.model">
+      <field name="name">Focus</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_ford_fusion" model="fleet.vehicle.model">
+      <field name="name">Fusion</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_ford_grand_c_max" model="fleet.vehicle.model">
+      <field name="name">Grand C-Max</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_ford_ka" model="fleet.vehicle.model">
+      <field name="name">Ka</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_ford_kuga" model="fleet.vehicle.model">
+      <field name="name">Kuga</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_ford_mondeo" model="fleet.vehicle.model">
+      <field name="name">Mondeo</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_ford_mustang" model="fleet.vehicle.model">
+      <field name="name">Mustang</field>
+      <field name="brand_id" eval="ref('brand_ford')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_geely_coolray" model="fleet.vehicle.model">
+      <field name="name">Coolray</field>
+      <field name="brand_id" eval="ref('brand_geely')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_geely_emgrand_7" model="fleet.vehicle.model">
+      <field name="name">Emgrand 7</field>
+      <field name="brand_id" eval="ref('brand_geely')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_geely_emgrand_x7" model="fleet.vehicle.model">
+      <field name="name">Emgrand X7</field>
+      <field name="brand_id" eval="ref('brand_geely')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_geely_imperial" model="fleet.vehicle.model">
+      <field name="name">Imperial</field>
+      <field name="brand_id" eval="ref('brand_geely')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_geely_okavango" model="fleet.vehicle.model">
+      <field name="name">Okavango</field>
+      <field name="brand_id" eval="ref('brand_geely')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_geely_pandino" model="fleet.vehicle.model">
+      <field name="name">Pandino</field>
+      <field name="brand_id" eval="ref('brand_geely')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_haval_h6" model="fleet.vehicle.model">
+      <field name="name">H6</field>
+      <field name="brand_id" eval="ref('brand_haval')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_haval_jolion" model="fleet.vehicle.model">
+      <field name="name">Jolion</field>
+      <field name="brand_id" eval="ref('brand_haval')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_honda_accord" model="fleet.vehicle.model">
+      <field name="name">Accord</field>
+      <field name="brand_id" eval="ref('brand_honda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_honda_city" model="fleet.vehicle.model">
+      <field name="name">City</field>
+      <field name="brand_id" eval="ref('brand_honda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_honda_civic" model="fleet.vehicle.model">
+      <field name="name">Civic</field>
+      <field name="brand_id" eval="ref('brand_honda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_honda_cr_v" model="fleet.vehicle.model">
+      <field name="name">CR-V</field>
+      <field name="brand_id" eval="ref('brand_honda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_honda_hr_v" model="fleet.vehicle.model">
+      <field name="name">HR-V</field>
+      <field name="brand_id" eval="ref('brand_honda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_honda_jazz" model="fleet.vehicle.model">
+      <field name="name">Jazz</field>
+      <field name="brand_id" eval="ref('brand_honda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_honda_pilot" model="fleet.vehicle.model">
+      <field name="name">Pilot</field>
+      <field name="brand_id" eval="ref('brand_honda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_hyundai_accent" model="fleet.vehicle.model">
+      <field name="name">Accent</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_accent_hci" model="fleet.vehicle.model">
+      <field name="name">Accent HCI</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_accent_rb" model="fleet.vehicle.model">
+      <field name="name">Accent RB</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_atos" model="fleet.vehicle.model">
+      <field name="name">Atos</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_hyundai_avante" model="fleet.vehicle.model">
+      <field name="name">Avante</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_bayon" model="fleet.vehicle.model">
+      <field name="name">Bayon</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_hyundai_creta" model="fleet.vehicle.model">
+      <field name="name">Creta</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_hyundai_elantra" model="fleet.vehicle.model">
+      <field name="name">Elantra</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_elantra_ad" model="fleet.vehicle.model">
+      <field name="name">Elantra AD</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_elantra_cn7" model="fleet.vehicle.model">
+      <field name="name">Elantra CN7</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_elantra_hd" model="fleet.vehicle.model">
+      <field name="name">Elantra HD</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_elantra_md" model="fleet.vehicle.model">
+      <field name="name">Elantra MD</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_excel" model="fleet.vehicle.model">
+      <field name="name">Excel</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_getz" model="fleet.vehicle.model">
+      <field name="name">Getz</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_hyundai_grand_i10" model="fleet.vehicle.model">
+      <field name="name">Grand i10</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_hyundai_h1" model="fleet.vehicle.model">
+      <field name="name">H1</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_van')" />
+    </record>
+    <record id="model_hyundai_i10" model="fleet.vehicle.model">
+      <field name="name">i10</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_hyundai_i20" model="fleet.vehicle.model">
+      <field name="name">i20</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_hyundai_i30" model="fleet.vehicle.model">
+      <field name="name">i30</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_hyundai_ix35" model="fleet.vehicle.model">
+      <field name="name">ix35</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_hyundai_matrix" model="fleet.vehicle.model">
+      <field name="name">Matrix</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_hyundai_santa_fe" model="fleet.vehicle.model">
+      <field name="name">Santa Fe</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_hyundai_solaris" model="fleet.vehicle.model">
+      <field name="name">Solaris</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_sonata" model="fleet.vehicle.model">
+      <field name="name">Sonata</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_hyundai_tucson" model="fleet.vehicle.model">
+      <field name="name">Tucson</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_hyundai_veloster" model="fleet.vehicle.model">
+      <field name="name">Veloster</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_hyundai_verna" model="fleet.vehicle.model">
+      <field name="name">Verna</field>
+      <field name="brand_id" eval="ref('brand_hyundai')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_jac_b15" model="fleet.vehicle.model">
+      <field name="name">B15</field>
+      <field name="brand_id" eval="ref('brand_jac')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_jac_j2" model="fleet.vehicle.model">
+      <field name="name">J2</field>
+      <field name="brand_id" eval="ref('brand_jac')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_jac_j3" model="fleet.vehicle.model">
+      <field name="name">J3</field>
+      <field name="brand_id" eval="ref('brand_jac')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_jac_j7" model="fleet.vehicle.model">
+      <field name="name">J7</field>
+      <field name="brand_id" eval="ref('brand_jac')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_jac_js3" model="fleet.vehicle.model">
+      <field name="name">JS3</field>
+      <field name="brand_id" eval="ref('brand_jac')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jac_js4" model="fleet.vehicle.model">
+      <field name="name">JS4</field>
+      <field name="brand_id" eval="ref('brand_jac')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jac_s2" model="fleet.vehicle.model">
+      <field name="name">S2</field>
+      <field name="brand_id" eval="ref('brand_jac')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jac_s3" model="fleet.vehicle.model">
+      <field name="name">S3</field>
+      <field name="brand_id" eval="ref('brand_jac')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jac_s4" model="fleet.vehicle.model">
+      <field name="name">S4</field>
+      <field name="brand_id" eval="ref('brand_jac')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jac_s7" model="fleet.vehicle.model">
+      <field name="name">S7</field>
+      <field name="brand_id" eval="ref('brand_jac')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jaguar_e_pace" model="fleet.vehicle.model">
+      <field name="name">E-Pace</field>
+      <field name="brand_id" eval="ref('brand_jaguar')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jaguar_f_pace" model="fleet.vehicle.model">
+      <field name="name">F-Pace</field>
+      <field name="brand_id" eval="ref('brand_jaguar')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jaguar_f_type" model="fleet.vehicle.model">
+      <field name="name">F-Type</field>
+      <field name="brand_id" eval="ref('brand_jaguar')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_jaguar_xe" model="fleet.vehicle.model">
+      <field name="name">XE</field>
+      <field name="brand_id" eval="ref('brand_jaguar')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_jaguar_xf" model="fleet.vehicle.model">
+      <field name="name">XF</field>
+      <field name="brand_id" eval="ref('brand_jaguar')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_jaguar_xj" model="fleet.vehicle.model">
+      <field name="name">XJ</field>
+      <field name="brand_id" eval="ref('brand_jaguar')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_jeep_cherokee" model="fleet.vehicle.model">
+      <field name="name">Cherokee</field>
+      <field name="brand_id" eval="ref('brand_jeep')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jeep_compass" model="fleet.vehicle.model">
+      <field name="name">Compass</field>
+      <field name="brand_id" eval="ref('brand_jeep')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jeep_grand_cherokee" model="fleet.vehicle.model">
+      <field name="name">Grand Cherokee</field>
+      <field name="brand_id" eval="ref('brand_jeep')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jeep_liberty" model="fleet.vehicle.model">
+      <field name="name">Liberty</field>
+      <field name="brand_id" eval="ref('brand_jeep')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jeep_renegade" model="fleet.vehicle.model">
+      <field name="name">Renegade</field>
+      <field name="brand_id" eval="ref('brand_jeep')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jeep_wrangler" model="fleet.vehicle.model">
+      <field name="name">Wrangler</field>
+      <field name="brand_id" eval="ref('brand_jeep')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jetour_x70" model="fleet.vehicle.model">
+      <field name="name">X70</field>
+      <field name="brand_id" eval="ref('brand_jetour')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_jetour_x95" model="fleet.vehicle.model">
+      <field name="name">X95</field>
+      <field name="brand_id" eval="ref('brand_jetour')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_kia_carens" model="fleet.vehicle.model">
+      <field name="name">Carens</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_kia_carnival" model="fleet.vehicle.model">
+      <field name="name">Carnival</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_kia_ceed" model="fleet.vehicle.model">
+      <field name="name">Ceed</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_kia_cerato" model="fleet.vehicle.model">
+      <field name="name">Cerato</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_kia_cerato_koup" model="fleet.vehicle.model">
+      <field name="name">Cerato Koup</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_kia_grand_cerato" model="fleet.vehicle.model">
+      <field name="name">Grand Cerato</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_kia_pegas" model="fleet.vehicle.model">
+      <field name="name">Pegas</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_kia_picanto" model="fleet.vehicle.model">
+      <field name="name">Picanto</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_kia_pride" model="fleet.vehicle.model">
+      <field name="name">Pride</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_kia_rio" model="fleet.vehicle.model">
+      <field name="name">Rio</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_kia_saipa" model="fleet.vehicle.model">
+      <field name="name">Saipa</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_kia_sorento" model="fleet.vehicle.model">
+      <field name="name">Sorento</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_kia_soul" model="fleet.vehicle.model">
+      <field name="name">Soul</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_kia_spectra" model="fleet.vehicle.model">
+      <field name="name">Spectra</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_kia_sportage" model="fleet.vehicle.model">
+      <field name="name">Sportage</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_kia_xceed" model="fleet.vehicle.model">
+      <field name="name">Xceed</field>
+      <field name="brand_id" eval="ref('brand_kia')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_lada_2104" model="fleet.vehicle.model">
+      <field name="name">2104</field>
+      <field name="brand_id" eval="ref('brand_lada')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_wagon')" />
+    </record>
+    <record id="model_lada_2105" model="fleet.vehicle.model">
+      <field name="name">2105</field>
+      <field name="brand_id" eval="ref('brand_lada')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_lada_2107" model="fleet.vehicle.model">
+      <field name="name">2107</field>
+      <field name="brand_id" eval="ref('brand_lada')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_lada_2110" model="fleet.vehicle.model">
+      <field name="name">2110</field>
+      <field name="brand_id" eval="ref('brand_lada')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_lada_granta" model="fleet.vehicle.model">
+      <field name="name">Granta</field>
+      <field name="brand_id" eval="ref('brand_lada')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_lada_kalina" model="fleet.vehicle.model">
+      <field name="name">Kalina</field>
+      <field name="brand_id" eval="ref('brand_lada')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_lada_largus" model="fleet.vehicle.model">
+      <field name="name">Largus</field>
+      <field name="brand_id" eval="ref('brand_lada')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_wagon')" />
+    </record>
+    <record id="model_lada_niva" model="fleet.vehicle.model">
+      <field name="name">Niva</field>
+      <field name="brand_id" eval="ref('brand_lada')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_lada_samara" model="fleet.vehicle.model">
+      <field name="name">Samara</field>
+      <field name="brand_id" eval="ref('brand_lada')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_land_rover_defender" model="fleet.vehicle.model">
+      <field name="name">Defender</field>
+      <field name="brand_id" eval="ref('brand_land_rover')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_land_rover_discovery" model="fleet.vehicle.model">
+      <field name="name">Discovery</field>
+      <field name="brand_id" eval="ref('brand_land_rover')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_land_rover_discovery_sport" model="fleet.vehicle.model">
+      <field name="name">Discovery Sport</field>
+      <field name="brand_id" eval="ref('brand_land_rover')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_land_rover_freelander" model="fleet.vehicle.model">
+      <field name="name">Freelander</field>
+      <field name="brand_id" eval="ref('brand_land_rover')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_land_rover_lr2" model="fleet.vehicle.model">
+      <field name="name">LR2</field>
+      <field name="brand_id" eval="ref('brand_land_rover')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_land_rover_lr3" model="fleet.vehicle.model">
+      <field name="name">LR3</field>
+      <field name="brand_id" eval="ref('brand_land_rover')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_land_rover_lr4" model="fleet.vehicle.model">
+      <field name="name">LR4</field>
+      <field name="brand_id" eval="ref('brand_land_rover')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_land_rover_range_rover" model="fleet.vehicle.model">
+      <field name="name">Range Rover</field>
+      <field name="brand_id" eval="ref('brand_land_rover')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record
+      id="model_land_rover_range_rover_evoque"
+      model="fleet.vehicle.model"
+    >
+      <field name="name">Range Rover Evoque</field>
+      <field name="brand_id" eval="ref('brand_land_rover')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_land_rover_range_rover_sport" model="fleet.vehicle.model">
+      <field name="name">Range Rover Sport</field>
+      <field name="brand_id" eval="ref('brand_land_rover')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_land_rover_range_rover_velar" model="fleet.vehicle.model">
+      <field name="name">Range Rover Velar</field>
+      <field name="brand_id" eval="ref('brand_land_rover')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_lexus_es" model="fleet.vehicle.model">
+      <field name="name">ES</field>
+      <field name="brand_id" eval="ref('brand_lexus')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_lexus_gs" model="fleet.vehicle.model">
+      <field name="name">GS</field>
+      <field name="brand_id" eval="ref('brand_lexus')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_lexus_is" model="fleet.vehicle.model">
+      <field name="name">IS</field>
+      <field name="brand_id" eval="ref('brand_lexus')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_lexus_ls" model="fleet.vehicle.model">
+      <field name="name">LS</field>
+      <field name="brand_id" eval="ref('brand_lexus')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_lexus_lx" model="fleet.vehicle.model">
+      <field name="name">LX</field>
+      <field name="brand_id" eval="ref('brand_lexus')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_lexus_nx" model="fleet.vehicle.model">
+      <field name="name">NX</field>
+      <field name="brand_id" eval="ref('brand_lexus')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_lexus_rx" model="fleet.vehicle.model">
+      <field name="name">RX</field>
+      <field name="brand_id" eval="ref('brand_lexus')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mazda_2" model="fleet.vehicle.model">
+      <field name="name">2</field>
+      <field name="brand_id" eval="ref('brand_mazda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mazda_3" model="fleet.vehicle.model">
+      <field name="name">3</field>
+      <field name="brand_id" eval="ref('brand_mazda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mazda_323" model="fleet.vehicle.model">
+      <field name="name">323</field>
+      <field name="brand_id" eval="ref('brand_mazda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mazda_6" model="fleet.vehicle.model">
+      <field name="name">6</field>
+      <field name="brand_id" eval="ref('brand_mazda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mazda_929" model="fleet.vehicle.model">
+      <field name="name">929</field>
+      <field name="brand_id" eval="ref('brand_mazda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mazda_cx_3" model="fleet.vehicle.model">
+      <field name="name">CX-3</field>
+      <field name="brand_id" eval="ref('brand_mazda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mazda_cx_5" model="fleet.vehicle.model">
+      <field name="name">CX-5</field>
+      <field name="brand_id" eval="ref('brand_mazda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mazda_cx_9" model="fleet.vehicle.model">
+      <field name="name">CX-9</field>
+      <field name="brand_id" eval="ref('brand_mazda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mercedes_benz_190" model="fleet.vehicle.model">
+      <field name="name">190</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mercedes_benz_200" model="fleet.vehicle.model">
+      <field name="name">200</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mercedes_benz_230" model="fleet.vehicle.model">
+      <field name="name">230</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mercedes_benz_280" model="fleet.vehicle.model">
+      <field name="name">280</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mercedes_benz_a_class" model="fleet.vehicle.model">
+      <field name="name">A-Class</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_mercedes_benz_b_class" model="fleet.vehicle.model">
+      <field name="name">B-Class</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_mercedes_benz_c_class" model="fleet.vehicle.model">
+      <field name="name">C-Class</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mercedes_benz_cla" model="fleet.vehicle.model">
+      <field name="name">CLA</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mercedes_benz_clk" model="fleet.vehicle.model">
+      <field name="name">CLK</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_mercedes_benz_cls" model="fleet.vehicle.model">
+      <field name="name">CLS</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mercedes_benz_e_class" model="fleet.vehicle.model">
+      <field name="name">E-Class</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mercedes_benz_g_class" model="fleet.vehicle.model">
+      <field name="name">G-Class</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mercedes_benz_gla" model="fleet.vehicle.model">
+      <field name="name">GLA</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mercedes_benz_glb" model="fleet.vehicle.model">
+      <field name="name">GLB</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mercedes_benz_glc" model="fleet.vehicle.model">
+      <field name="name">GLC</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mercedes_benz_gle" model="fleet.vehicle.model">
+      <field name="name">GLE</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mercedes_benz_glk" model="fleet.vehicle.model">
+      <field name="name">GLK</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mercedes_benz_gls" model="fleet.vehicle.model">
+      <field name="name">GLS</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mercedes_benz_ml" model="fleet.vehicle.model">
+      <field name="name">ML</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mercedes_benz_s_class" model="fleet.vehicle.model">
+      <field name="name">S-Class</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mercedes_benz_sel" model="fleet.vehicle.model">
+      <field name="name">SEL</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mercedes_benz_sl" model="fleet.vehicle.model">
+      <field name="name">SL</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_convertible')"
+      />
+    </record>
+    <record id="model_mercedes_benz_slk" model="fleet.vehicle.model">
+      <field name="name">SLK</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_convertible')"
+      />
+    </record>
+    <record id="model_mercedes_benz_v_class" model="fleet.vehicle.model">
+      <field name="name">V-Class</field>
+      <field name="brand_id" eval="ref('brand_mercedes_benz')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_van')" />
+    </record>
+    <record id="model_mg_3" model="fleet.vehicle.model">
+      <field name="name">3</field>
+      <field name="brand_id" eval="ref('brand_mg')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_mg_350" model="fleet.vehicle.model">
+      <field name="name">350</field>
+      <field name="brand_id" eval="ref('brand_mg')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mg_360" model="fleet.vehicle.model">
+      <field name="name">360</field>
+      <field name="brand_id" eval="ref('brand_mg')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mg_5" model="fleet.vehicle.model">
+      <field name="name">5</field>
+      <field name="brand_id" eval="ref('brand_mg')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mg_6" model="fleet.vehicle.model">
+      <field name="name">6</field>
+      <field name="brand_id" eval="ref('brand_mg')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mg_hs" model="fleet.vehicle.model">
+      <field name="name">HS</field>
+      <field name="brand_id" eval="ref('brand_mg')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mg_rx5" model="fleet.vehicle.model">
+      <field name="name">RX5</field>
+      <field name="brand_id" eval="ref('brand_mg')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mg_zs" model="fleet.vehicle.model">
+      <field name="name">ZS</field>
+      <field name="brand_id" eval="ref('brand_mg')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mini_clubman" model="fleet.vehicle.model">
+      <field name="name">Clubman</field>
+      <field name="brand_id" eval="ref('brand_mini')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_wagon')" />
+    </record>
+    <record id="model_mini_cooper" model="fleet.vehicle.model">
+      <field name="name">Cooper</field>
+      <field name="brand_id" eval="ref('brand_mini')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_mini_cooper_s" model="fleet.vehicle.model">
+      <field name="name">Cooper S</field>
+      <field name="brand_id" eval="ref('brand_mini')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_mini_countryman" model="fleet.vehicle.model">
+      <field name="name">Countryman</field>
+      <field name="brand_id" eval="ref('brand_mini')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mini_paceman" model="fleet.vehicle.model">
+      <field name="name">Paceman</field>
+      <field name="brand_id" eval="ref('brand_mini')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_mitsubishi_attrage" model="fleet.vehicle.model">
+      <field name="name">Attrage</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mitsubishi_colt" model="fleet.vehicle.model">
+      <field name="name">Colt</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_mitsubishi_eclipse_cross" model="fleet.vehicle.model">
+      <field name="name">Eclipse Cross</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mitsubishi_galant" model="fleet.vehicle.model">
+      <field name="name">Galant</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mitsubishi_grandis" model="fleet.vehicle.model">
+      <field name="name">Grandis</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_mitsubishi_lancer" model="fleet.vehicle.model">
+      <field name="name">Lancer</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mitsubishi_lancer_crystala" model="fleet.vehicle.model">
+      <field name="name">Lancer Crystala</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mitsubishi_lancer_ex" model="fleet.vehicle.model">
+      <field name="name">Lancer EX</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mitsubishi_lancer_puma" model="fleet.vehicle.model">
+      <field name="name">Lancer Puma</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_mitsubishi_mirage" model="fleet.vehicle.model">
+      <field name="name">Mirage</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_mitsubishi_pajero" model="fleet.vehicle.model">
+      <field name="name">Pajero</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_mitsubishi_xpander" model="fleet.vehicle.model">
+      <field name="name">Xpander</field>
+      <field name="brand_id" eval="ref('brand_mitsubishi')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_nissan_juke" model="fleet.vehicle.model">
+      <field name="name">Juke</field>
+      <field name="brand_id" eval="ref('brand_nissan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_nissan_patrol" model="fleet.vehicle.model">
+      <field name="name">Patrol</field>
+      <field name="brand_id" eval="ref('brand_nissan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_nissan_pick_up" model="fleet.vehicle.model">
+      <field name="name">Pick up</field>
+      <field name="brand_id" eval="ref('brand_nissan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_truck')" />
+    </record>
+    <record id="model_nissan_qashqai" model="fleet.vehicle.model">
+      <field name="name">Qashqai</field>
+      <field name="brand_id" eval="ref('brand_nissan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_nissan_sentra" model="fleet.vehicle.model">
+      <field name="name">Sentra</field>
+      <field name="brand_id" eval="ref('brand_nissan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_nissan_sunny" model="fleet.vehicle.model">
+      <field name="name">Sunny</field>
+      <field name="brand_id" eval="ref('brand_nissan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_nissan_tiida" model="fleet.vehicle.model">
+      <field name="name">Tiida</field>
+      <field name="brand_id" eval="ref('brand_nissan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_nissan_x_trail" model="fleet.vehicle.model">
+      <field name="name">X-Trail</field>
+      <field name="brand_id" eval="ref('brand_nissan')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_opel_adam" model="fleet.vehicle.model">
+      <field name="name">Adam</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_opel_astra" model="fleet.vehicle.model">
+      <field name="name">Astra</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_opel_cascada" model="fleet.vehicle.model">
+      <field name="name">Cascada</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_convertible')"
+      />
+    </record>
+    <record id="model_opel_corsa" model="fleet.vehicle.model">
+      <field name="name">Corsa</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_opel_crossland" model="fleet.vehicle.model">
+      <field name="name">Crossland</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_opel_crossland_x" model="fleet.vehicle.model">
+      <field name="name">Crossland X</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_opel_grandland" model="fleet.vehicle.model">
+      <field name="name">Grandland</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_opel_grandland_x" model="fleet.vehicle.model">
+      <field name="name">Grandland X</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_opel_insignia" model="fleet.vehicle.model">
+      <field name="name">Insignia</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_opel_meriva" model="fleet.vehicle.model">
+      <field name="name">Meriva</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_opel_mokka" model="fleet.vehicle.model">
+      <field name="name">Mokka</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_opel_vectra" model="fleet.vehicle.model">
+      <field name="name">Vectra</field>
+      <field name="brand_id" eval="ref('brand_opel')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_peugeot_2008" model="fleet.vehicle.model">
+      <field name="name">2008</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_peugeot_206" model="fleet.vehicle.model">
+      <field name="name">206</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_peugeot_207" model="fleet.vehicle.model">
+      <field name="name">207</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_peugeot_208" model="fleet.vehicle.model">
+      <field name="name">208</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_peugeot_3008" model="fleet.vehicle.model">
+      <field name="name">3008</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_peugeot_301" model="fleet.vehicle.model">
+      <field name="name">301</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_peugeot_307" model="fleet.vehicle.model">
+      <field name="name">307</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_peugeot_308" model="fleet.vehicle.model">
+      <field name="name">308</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_peugeot_405" model="fleet.vehicle.model">
+      <field name="name">405</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_peugeot_406" model="fleet.vehicle.model">
+      <field name="name">406</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_peugeot_407" model="fleet.vehicle.model">
+      <field name="name">407</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_peugeot_408" model="fleet.vehicle.model">
+      <field name="name">408</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_peugeot_5008" model="fleet.vehicle.model">
+      <field name="name">5008</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_peugeot_504" model="fleet.vehicle.model">
+      <field name="name">504</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_peugeot_505" model="fleet.vehicle.model">
+      <field name="name">505</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_peugeot_508" model="fleet.vehicle.model">
+      <field name="name">508</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_peugeot_rcz" model="fleet.vehicle.model">
+      <field name="name">RCZ</field>
+      <field name="brand_id" eval="ref('brand_peugeot')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_porsche_718_boxster" model="fleet.vehicle.model">
+      <field name="name">718 Boxster</field>
+      <field name="brand_id" eval="ref('brand_porsche')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_convertible')"
+      />
+    </record>
+    <record id="model_porsche_718_cayman" model="fleet.vehicle.model">
+      <field name="name">718 Cayman</field>
+      <field name="brand_id" eval="ref('brand_porsche')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_porsche_911" model="fleet.vehicle.model">
+      <field name="name">911</field>
+      <field name="brand_id" eval="ref('brand_porsche')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_porsche_boxster" model="fleet.vehicle.model">
+      <field name="name">Boxster</field>
+      <field name="brand_id" eval="ref('brand_porsche')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_convertible')"
+      />
+    </record>
+    <record id="model_porsche_cayenne" model="fleet.vehicle.model">
+      <field name="name">Cayenne</field>
+      <field name="brand_id" eval="ref('brand_porsche')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_porsche_cayman" model="fleet.vehicle.model">
+      <field name="name">Cayman</field>
+      <field name="brand_id" eval="ref('brand_porsche')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_porsche_macan" model="fleet.vehicle.model">
+      <field name="name">Macan</field>
+      <field name="brand_id" eval="ref('brand_porsche')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_porsche_panamera" model="fleet.vehicle.model">
+      <field name="name">Panamera</field>
+      <field name="brand_id" eval="ref('brand_porsche')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_proton_exora" model="fleet.vehicle.model">
+      <field name="name">Exora</field>
+      <field name="brand_id" eval="ref('brand_proton')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_proton_gen_2" model="fleet.vehicle.model">
+      <field name="name">Gen-2</field>
+      <field name="brand_id" eval="ref('brand_proton')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_proton_persona" model="fleet.vehicle.model">
+      <field name="name">Persona</field>
+      <field name="brand_id" eval="ref('brand_proton')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_proton_preve" model="fleet.vehicle.model">
+      <field name="name">Preve</field>
+      <field name="brand_id" eval="ref('brand_proton')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_proton_saga" model="fleet.vehicle.model">
+      <field name="name">Saga</field>
+      <field name="brand_id" eval="ref('brand_proton')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_proton_waja" model="fleet.vehicle.model">
+      <field name="name">Waja</field>
+      <field name="brand_id" eval="ref('brand_proton')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_proton_wira" model="fleet.vehicle.model">
+      <field name="name">Wira</field>
+      <field name="brand_id" eval="ref('brand_proton')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_renault_captur" model="fleet.vehicle.model">
+      <field name="name">Captur</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_renault_clio" model="fleet.vehicle.model">
+      <field name="name">Clio</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_renault_duster" model="fleet.vehicle.model">
+      <field name="name">Duster</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_renault_fluence" model="fleet.vehicle.model">
+      <field name="name">Fluence</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_renault_kadjar" model="fleet.vehicle.model">
+      <field name="name">Kadjar</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_renault_logan" model="fleet.vehicle.model">
+      <field name="name">Logan</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_renault_megane" model="fleet.vehicle.model">
+      <field name="name">Megane</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_renault_optima" model="fleet.vehicle.model">
+      <field name="name">Optima</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_renault_rainbow" model="fleet.vehicle.model">
+      <field name="name">Rainbow</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_renault_sandero" model="fleet.vehicle.model">
+      <field name="name">Sandero</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_renault_sandero_stepway" model="fleet.vehicle.model">
+      <field name="name">Sandero Stepway</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_renault_scenic" model="fleet.vehicle.model">
+      <field name="name">Scenic</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_renault_symbol" model="fleet.vehicle.model">
+      <field name="name">Symbol</field>
+      <field name="brand_id" eval="ref('brand_renault')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_seat_altea" model="fleet.vehicle.model">
+      <field name="name">Altea</field>
+      <field name="brand_id" eval="ref('brand_seat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_seat_altea_xl" model="fleet.vehicle.model">
+      <field name="name">Altea XL</field>
+      <field name="brand_id" eval="ref('brand_seat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_seat_arona" model="fleet.vehicle.model">
+      <field name="name">Arona</field>
+      <field name="brand_id" eval="ref('brand_seat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_seat_ateca" model="fleet.vehicle.model">
+      <field name="name">Ateca</field>
+      <field name="brand_id" eval="ref('brand_seat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_seat_cordoba" model="fleet.vehicle.model">
+      <field name="name">Cordoba</field>
+      <field name="brand_id" eval="ref('brand_seat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_seat_ibiza" model="fleet.vehicle.model">
+      <field name="name">Ibiza</field>
+      <field name="brand_id" eval="ref('brand_seat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_seat_leon" model="fleet.vehicle.model">
+      <field name="name">Leon</field>
+      <field name="brand_id" eval="ref('brand_seat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_seat_tarraco" model="fleet.vehicle.model">
+      <field name="name">Tarraco</field>
+      <field name="brand_id" eval="ref('brand_seat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_seat_toledo" model="fleet.vehicle.model">
+      <field name="name">Toledo</field>
+      <field name="brand_id" eval="ref('brand_seat')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_skoda_a4" model="fleet.vehicle.model">
+      <field name="name">A4</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_skoda_a5" model="fleet.vehicle.model">
+      <field name="name">A5</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_skoda_fabia" model="fleet.vehicle.model">
+      <field name="name">Fabia</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_skoda_fantasia" model="fleet.vehicle.model">
+      <field name="name">Fantasia</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_skoda_favorit" model="fleet.vehicle.model">
+      <field name="name">Favorit</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_skoda_felicia" model="fleet.vehicle.model">
+      <field name="name">Felicia</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_skoda_kamiq" model="fleet.vehicle.model">
+      <field name="name">Kamiq</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_skoda_karoq" model="fleet.vehicle.model">
+      <field name="name">Karoq</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_skoda_kodiaq" model="fleet.vehicle.model">
+      <field name="name">Kodiaq</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_skoda_octavia" model="fleet.vehicle.model">
+      <field name="name">Octavia</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_skoda_rapid" model="fleet.vehicle.model">
+      <field name="name">Rapid</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_skoda_roomster" model="fleet.vehicle.model">
+      <field name="name">Roomster</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_skoda_scala" model="fleet.vehicle.model">
+      <field name="name">Scala</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_skoda_superb" model="fleet.vehicle.model">
+      <field name="name">Superb</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_skoda_yeti" model="fleet.vehicle.model">
+      <field name="name">Yeti</field>
+      <field name="brand_id" eval="ref('brand_skoda')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_soueast_dx3" model="fleet.vehicle.model">
+      <field name="name">DX3</field>
+      <field name="brand_id" eval="ref('brand_soueast')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_soueast_dx7" model="fleet.vehicle.model">
+      <field name="name">DX7</field>
+      <field name="brand_id" eval="ref('brand_soueast')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_speranza_a113" model="fleet.vehicle.model">
+      <field name="name">A113</field>
+      <field name="brand_id" eval="ref('brand_speranza')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_speranza_a213" model="fleet.vehicle.model">
+      <field name="name">A213</field>
+      <field name="brand_id" eval="ref('brand_speranza')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_speranza_a516" model="fleet.vehicle.model">
+      <field name="name">A516</field>
+      <field name="brand_id" eval="ref('brand_speranza')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_speranza_a620" model="fleet.vehicle.model">
+      <field name="name">A620</field>
+      <field name="brand_id" eval="ref('brand_speranza')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_speranza_m11" model="fleet.vehicle.model">
+      <field name="name">M11</field>
+      <field name="brand_id" eval="ref('brand_speranza')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_speranza_m12" model="fleet.vehicle.model">
+      <field name="name">M12</field>
+      <field name="brand_id" eval="ref('brand_speranza')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_speranza_tiggo" model="fleet.vehicle.model">
+      <field name="name">Tiggo</field>
+      <field name="brand_id" eval="ref('brand_speranza')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_ssangyong_korando" model="fleet.vehicle.model">
+      <field name="name">Korando</field>
+      <field name="brand_id" eval="ref('brand_ssangyong')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_ssangyong_musso" model="fleet.vehicle.model">
+      <field name="name">Musso</field>
+      <field name="brand_id" eval="ref('brand_ssangyong')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_ssangyong_rexton" model="fleet.vehicle.model">
+      <field name="name">Rexton</field>
+      <field name="brand_id" eval="ref('brand_ssangyong')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_ssangyong_tivoli" model="fleet.vehicle.model">
+      <field name="name">Tivoli</field>
+      <field name="brand_id" eval="ref('brand_ssangyong')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_ssangyong_xlv" model="fleet.vehicle.model">
+      <field name="name">XLV</field>
+      <field name="brand_id" eval="ref('brand_ssangyong')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_subaru_forester" model="fleet.vehicle.model">
+      <field name="name">Forester</field>
+      <field name="brand_id" eval="ref('brand_subaru')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_subaru_impreza" model="fleet.vehicle.model">
+      <field name="name">Impreza</field>
+      <field name="brand_id" eval="ref('brand_subaru')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_subaru_legacy" model="fleet.vehicle.model">
+      <field name="name">Legacy</field>
+      <field name="brand_id" eval="ref('brand_subaru')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_subaru_xv" model="fleet.vehicle.model">
+      <field name="name">XV</field>
+      <field name="brand_id" eval="ref('brand_subaru')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_suzuki_alto" model="fleet.vehicle.model">
+      <field name="name">Alto</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_suzuki_baleno" model="fleet.vehicle.model">
+      <field name="name">Baleno</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_suzuki_celerio" model="fleet.vehicle.model">
+      <field name="name">Celerio</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_suzuki_ciaz" model="fleet.vehicle.model">
+      <field name="name">Ciaz</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_suzuki_ertiga" model="fleet.vehicle.model">
+      <field name="name">Ertiga</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_suzuki_jimny" model="fleet.vehicle.model">
+      <field name="name">Jimny</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_suzuki_maruti" model="fleet.vehicle.model">
+      <field name="name">Maruti</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_suzuki_s_presso" model="fleet.vehicle.model">
+      <field name="name">S-Presso</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_suzuki_swift" model="fleet.vehicle.model">
+      <field name="name">Swift</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_suzuki_swift_dzire" model="fleet.vehicle.model">
+      <field name="name">Swift Dzire</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_suzuki_sx4" model="fleet.vehicle.model">
+      <field name="name">SX4</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_suzuki_vitara" model="fleet.vehicle.model">
+      <field name="name">Vitara</field>
+      <field name="brand_id" eval="ref('brand_suzuki')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_toyota_auris" model="fleet.vehicle.model">
+      <field name="name">Auris</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_toyota_avanza" model="fleet.vehicle.model">
+      <field name="name">Avanza</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_toyota_belta" model="fleet.vehicle.model">
+      <field name="name">Belta</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_toyota_c_hr" model="fleet.vehicle.model">
+      <field name="name">C-HR</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_toyota_camry" model="fleet.vehicle.model">
+      <field name="name">Camry</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_toyota_corolla" model="fleet.vehicle.model">
+      <field name="name">Corolla</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_toyota_echo" model="fleet.vehicle.model">
+      <field name="name">Echo</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_toyota_fortuner" model="fleet.vehicle.model">
+      <field name="name">Fortuner</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_toyota_hiace" model="fleet.vehicle.model">
+      <field name="name">Hiace</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_van')" />
+    </record>
+    <record id="model_toyota_hilux" model="fleet.vehicle.model">
+      <field name="name">Hilux</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_truck')" />
+    </record>
+    <record id="model_toyota_land_cruiser" model="fleet.vehicle.model">
+      <field name="name">Land Cruiser</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_toyota_prado" model="fleet.vehicle.model">
+      <field name="name">Prado</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_toyota_rush" model="fleet.vehicle.model">
+      <field name="name">Rush</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_toyota_starlet" model="fleet.vehicle.model">
+      <field name="name">Starlet</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_toyota_tercel" model="fleet.vehicle.model">
+      <field name="name">Tercel</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_toyota_yaris" model="fleet.vehicle.model">
+      <field name="name">Yaris</field>
+      <field name="brand_id" eval="ref('brand_toyota')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_volkswagen_beetle" model="fleet.vehicle.model">
+      <field name="name">Beetle</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_volkswagen_bora" model="fleet.vehicle.model">
+      <field name="name">Bora</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_volkswagen_caddy" model="fleet.vehicle.model">
+      <field name="name">Caddy</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_van')" />
+    </record>
+    <record id="model_volkswagen_cc" model="fleet.vehicle.model">
+      <field name="name">CC</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_volkswagen_crosstouran" model="fleet.vehicle.model">
+      <field name="name">CrossTouran</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_volkswagen_eos" model="fleet.vehicle.model">
+      <field name="name">Eos</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_convertible')"
+      />
+    </record>
+    <record id="model_volkswagen_golf" model="fleet.vehicle.model">
+      <field name="name">Golf</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_volkswagen_jetta" model="fleet.vehicle.model">
+      <field name="name">Jetta</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_volkswagen_parati" model="fleet.vehicle.model">
+      <field name="name">Parati</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_wagon')" />
+    </record>
+    <record id="model_volkswagen_passat" model="fleet.vehicle.model">
+      <field name="name">Passat</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_volkswagen_passat_cc" model="fleet.vehicle.model">
+      <field name="name">Passat CC</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_volkswagen_pointer" model="fleet.vehicle.model">
+      <field name="name">Pointer</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_volkswagen_polo" model="fleet.vehicle.model">
+      <field name="name">Polo</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_volkswagen_scirocco" model="fleet.vehicle.model">
+      <field name="name">Scirocco</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_coupe')" />
+    </record>
+    <record id="model_volkswagen_suran" model="fleet.vehicle.model">
+      <field name="name">Suran</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_volkswagen_tiguan" model="fleet.vehicle.model">
+      <field name="name">Tiguan</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_volkswagen_touareg" model="fleet.vehicle.model">
+      <field name="name">Touareg</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_volkswagen_touran" model="fleet.vehicle.model">
+      <field name="name">Touran</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_minivan')" />
+    </record>
+    <record id="model_volkswagen_vento" model="fleet.vehicle.model">
+      <field name="name">Vento</field>
+      <field name="brand_id" eval="ref('brand_volkswagen')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_volvo_c30" model="fleet.vehicle.model">
+      <field name="name">C30</field>
+      <field name="brand_id" eval="ref('brand_volvo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_volvo_s40" model="fleet.vehicle.model">
+      <field name="name">S40</field>
+      <field name="brand_id" eval="ref('brand_volvo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_volvo_s60" model="fleet.vehicle.model">
+      <field name="name">S60</field>
+      <field name="brand_id" eval="ref('brand_volvo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_volvo_s80" model="fleet.vehicle.model">
+      <field name="name">S80</field>
+      <field name="brand_id" eval="ref('brand_volvo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+    <record id="model_volvo_v40" model="fleet.vehicle.model">
+      <field name="name">V40</field>
+      <field name="brand_id" eval="ref('brand_volvo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_volvo_v60" model="fleet.vehicle.model">
+      <field name="name">V60</field>
+      <field name="brand_id" eval="ref('brand_volvo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_wagon')" />
+    </record>
+    <record id="model_volvo_xc40" model="fleet.vehicle.model">
+      <field name="name">XC40</field>
+      <field name="brand_id" eval="ref('brand_volvo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_volvo_xc60" model="fleet.vehicle.model">
+      <field name="name">XC60</field>
+      <field name="brand_id" eval="ref('brand_volvo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_volvo_xc90" model="fleet.vehicle.model">
+      <field name="name">XC90</field>
+      <field name="brand_id" eval="ref('brand_volvo')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_zotye_explosion" model="fleet.vehicle.model">
+      <field name="name">Explosion</field>
+      <field name="brand_id" eval="ref('brand_zotye')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_zotye_sr7" model="fleet.vehicle.model">
+      <field name="name">SR7</field>
+      <field name="brand_id" eval="ref('brand_zotye')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_zotye_t600" model="fleet.vehicle.model">
+      <field name="name">T600</field>
+      <field name="brand_id" eval="ref('brand_zotye')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_suv')" />
+    </record>
+    <record id="model_zotye_z100" model="fleet.vehicle.model">
+      <field name="name">Z100</field>
+      <field name="brand_id" eval="ref('brand_zotye')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field
+        name="category_id"
+        eval="ref('fleet_vehicle_category_hatchback')"
+      />
+    </record>
+    <record id="model_zotye_z300" model="fleet.vehicle.model">
+      <field name="name">Z300</field>
+      <field name="brand_id" eval="ref('brand_zotye')" />
+      <field name="vehicle_type" eval="'car'" />
+      <field name="category_id" eval="ref('fleet_vehicle_category_sedan')" />
+    </record>
+  </data>
+</odoo>
