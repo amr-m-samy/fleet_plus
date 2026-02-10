@@ -25,6 +25,7 @@ class FleetVehicleModelBrand(models.Model):
     name = fields.Char("Name", required=True)
     active = fields.Boolean(default=True)
     image_128 = fields.Image("Logo", max_width=128, max_height=128)
+    image_location = fields.Char(compute="_compute_image_location")
     model_count = fields.Integer(
         compute="_compute_model_count", string="", store=True
     )
@@ -58,6 +59,13 @@ class FleetVehicleModelBrand(models.Model):
         }
 
         return view
+
+    def _compute_image_location(self):
+        for record in self:
+            if record.image_128:
+                record.image_location = f"/web/image/fleet.vehicle.model.brand/{record.id}/image_128"
+            else:
+                record.image_location = False
 
 
 FUEL_TYPES = [
